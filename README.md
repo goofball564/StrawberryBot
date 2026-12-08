@@ -8,7 +8,7 @@ A Twitch chatbot that replies to `!strawberryfact` with a random strawberry fact
    OAuth Redirect URL to `http://localhost:3000/callback` (it must match `redirect_url` in `config.json`).
 2. `cp credentials.example.json credentials.json` and fill in your client ID and secret.
 3. `cp config.example.json config.json` and list the channels to join.
-4. `go run .`
+4. `go run ./src`
 5. The first time, open the printed URL and log in as the account the bot should chat as.
    The token is saved to `token.json` and refreshed automatically after that.
 
