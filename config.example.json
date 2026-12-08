@@ -1,0 +1,4 @@
+{
+  "channels": ["yourchannel"],
+  "redirect_url": "http://localhost:3000/callback"
+}

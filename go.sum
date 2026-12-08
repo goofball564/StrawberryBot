@@ -1,0 +1,4 @@
+github.com/adeithe/go-twitch v0.4.2 h1:C9RjnJoxzpAMDfmDRcS/0T/9U4fAohq5De9wlF5YXGU=
+github.com/adeithe/go-twitch v0.4.2/go.mod h1:tzliBAniAFUVC6W97GmV8uNvh5LzDS+SqK9wnEum9Jc=
+golang.org/x/oauth2 v0.38.0 h1:uW7XQbcu1eoiQS7uMJvLOjPMl04bTbmY1VeRPxvbspI=
+golang.org/x/oauth2 v0.38.0/go.mod h1:IxwZNxUULJmpBFf9K/9NTMSIfZZuvuTy1gGxhigP/58=
