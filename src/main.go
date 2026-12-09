@@ -75,6 +75,11 @@ func main() {
 }
 
 func run(parent context.Context, credsPath, configPath, tokenPath string) error {
+	err := refreshFacts()
+	if err != nil {
+		return err
+	}
+
 	ctx, cancel := context.WithCancelCause(parent)
 	defer cancel(nil)
 
